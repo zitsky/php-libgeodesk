@@ -1,0 +1,35 @@
+build/
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.gol
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+php-cpp/
+libgeodesk/
+# PECL build files
+autom4te.cache/
+config.log
+config.status
+configure
+*.lo
+*.la
+.libs/
+.deps/
+# Git submodules (не игнорируем, они должны быть в репозитории)
+# php-cpp/
+# libgeodesk/
+
+# Временные симлинки для PHP-CPP (создаются скриптом prepare-deps.sh)
+php-cpp/include/phpcpp/
+

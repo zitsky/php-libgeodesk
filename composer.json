@@ -1,0 +1,40 @@
+{
+    "name": "zitsky/libgeodesk",
+    "description": "PHP 8+ extension for libgeodesk - fast and storage-efficient spatial database for OpenStreetMap data",
+    "version": "0.0.1",
+    "type": "php-ext",
+    "keywords": [
+        "geodesk",
+        "geospatial",
+        "osm",
+        "openstreetmap",
+        "spatial",
+        "database",
+        "gis"
+    ],
+    "homepage": "https://github.com/zitsky/php-libgeodesk",
+    "license": "LGPL-3.0-only",
+    "authors": [
+        {
+            "name": "Kirill",
+            "email": "i@zitsky.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "php-ext": {
+        "extension-name": "libgeodesk",
+        "configure-options": [
+            {
+                "name": "enable-libgeodesk",
+                "description": "Enable libgeodesk support",
+                "needs-value": false
+            }
+        ]
+    },
+    "scripts": {
+        "prepare": "bash scripts/prepare-deps.sh"
+    }
+}
+

@@ -1,0 +1,528 @@
+-include src/geodesk_extension.dep
+src/geodesk_extension.lo: /Users/ijonic/projects/php-libgeodesk/src/geodesk_extension.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/src/geodesk_extension.cpp -o src/geodesk_extension.lo  -MMD -MF src/geodesk_extension.dep -MT src/geodesk_extension.lo
+-include src/Features.dep
+src/Features.lo: /Users/ijonic/projects/php-libgeodesk/src/Features.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/src/Features.cpp -o src/Features.lo  -MMD -MF src/Features.dep -MT src/Features.lo
+-include src/Feature.dep
+src/Feature.lo: /Users/ijonic/projects/php-libgeodesk/src/Feature.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/src/Feature.cpp -o src/Feature.lo  -MMD -MF src/Feature.dep -MT src/Feature.lo
+-include src/Relation.dep
+src/Relation.lo: /Users/ijonic/projects/php-libgeodesk/src/Relation.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/src/Relation.cpp -o src/Relation.lo  -MMD -MF src/Relation.dep -MT src/Relation.lo
+-include src/Query.dep
+src/Query.lo: /Users/ijonic/projects/php-libgeodesk/src/Query.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/src/Query.cpp -o src/Query.lo  -MMD -MF src/Query.dep -MT src/Query.lo
+-include php-cpp/zend/extension.dep
+php-cpp/zend/extension.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/extension.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/extension.cpp -o php-cpp/zend/extension.lo  -MMD -MF php-cpp/zend/extension.dep -MT php-cpp/zend/extension.lo
+-include php-cpp/zend/exists.dep
+php-cpp/zend/exists.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exists.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exists.cpp -o php-cpp/zend/exists.lo  -MMD -MF php-cpp/zend/exists.dep -MT php-cpp/zend/exists.lo
+-include php-cpp/zend/zval.dep
+php-cpp/zend/zval.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/zval.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/zval.cpp -o php-cpp/zend/zval.lo  -MMD -MF php-cpp/zend/zval.dep -MT php-cpp/zend/zval.lo
+-include php-cpp/zend/hashmember.dep
+php-cpp/zend/hashmember.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/hashmember.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/hashmember.cpp -o php-cpp/zend/hashmember.lo  -MMD -MF php-cpp/zend/hashmember.dep -MT php-cpp/zend/hashmember.lo
+-include php-cpp/zend/throwable.dep
+php-cpp/zend/throwable.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/throwable.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/throwable.cpp -o php-cpp/zend/throwable.lo  -MMD -MF php-cpp/zend/throwable.dep -MT php-cpp/zend/throwable.lo
+-include php-cpp/zend/zendcallable.dep
+php-cpp/zend/zendcallable.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/zendcallable.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/zendcallable.cpp -o php-cpp/zend/zendcallable.lo  -MMD -MF php-cpp/zend/zendcallable.dep -MT php-cpp/zend/zendcallable.lo
+-include php-cpp/zend/exception.dep
+php-cpp/zend/exception.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exception.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exception.cpp -o php-cpp/zend/exception.lo  -MMD -MF php-cpp/zend/exception.dep -MT php-cpp/zend/exception.lo
+-include php-cpp/zend/error.dep
+php-cpp/zend/error.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/error.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/error.cpp -o php-cpp/zend/error.lo  -MMD -MF php-cpp/zend/error.dep -MT php-cpp/zend/error.lo
+-include php-cpp/zend/module.dep
+php-cpp/zend/module.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/module.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/module.cpp -o php-cpp/zend/module.lo  -MMD -MF php-cpp/zend/module.dep -MT php-cpp/zend/module.lo
+-include php-cpp/zend/script.dep
+php-cpp/zend/script.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/script.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/script.cpp -o php-cpp/zend/script.lo  -MMD -MF php-cpp/zend/script.dep -MT php-cpp/zend/script.lo
+-include php-cpp/zend/object.dep
+php-cpp/zend/object.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/object.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/object.cpp -o php-cpp/zend/object.lo  -MMD -MF php-cpp/zend/object.dep -MT php-cpp/zend/object.lo
+-include php-cpp/zend/namespace.dep
+php-cpp/zend/namespace.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/namespace.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/namespace.cpp -o php-cpp/zend/namespace.lo  -MMD -MF php-cpp/zend/namespace.dep -MT php-cpp/zend/namespace.lo
+-include php-cpp/zend/globals.dep
+php-cpp/zend/globals.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/globals.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/globals.cpp -o php-cpp/zend/globals.lo  -MMD -MF php-cpp/zend/globals.dep -MT php-cpp/zend/globals.lo
+-include php-cpp/zend/base.dep
+php-cpp/zend/base.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/base.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/base.cpp -o php-cpp/zend/base.lo  -MMD -MF php-cpp/zend/base.dep -MT php-cpp/zend/base.lo
+-include php-cpp/zend/function.dep
+php-cpp/zend/function.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/function.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/function.cpp -o php-cpp/zend/function.lo  -MMD -MF php-cpp/zend/function.dep -MT php-cpp/zend/function.lo
+-include php-cpp/zend/members.dep
+php-cpp/zend/members.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/members.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/members.cpp -o php-cpp/zend/members.lo  -MMD -MF php-cpp/zend/members.dep -MT php-cpp/zend/members.lo
+-include php-cpp/zend/extensionimpl.dep
+php-cpp/zend/extensionimpl.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/extensionimpl.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/extensionimpl.cpp -o php-cpp/zend/extensionimpl.lo  -MMD -MF php-cpp/zend/extensionimpl.dep -MT php-cpp/zend/extensionimpl.lo
+-include php-cpp/zend/super.dep
+php-cpp/zend/super.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/super.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/super.cpp -o php-cpp/zend/super.lo  -MMD -MF php-cpp/zend/super.dep -MT php-cpp/zend/super.lo
+-include php-cpp/zend/sapi.dep
+php-cpp/zend/sapi.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/sapi.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/sapi.cpp -o php-cpp/zend/sapi.lo  -MMD -MF php-cpp/zend/sapi.dep -MT php-cpp/zend/sapi.lo
+-include php-cpp/zend/interface.dep
+php-cpp/zend/interface.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/interface.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/interface.cpp -o php-cpp/zend/interface.lo  -MMD -MF php-cpp/zend/interface.dep -MT php-cpp/zend/interface.lo
+-include php-cpp/zend/file.dep
+php-cpp/zend/file.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/file.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/file.cpp -o php-cpp/zend/file.lo  -MMD -MF php-cpp/zend/file.dep -MT php-cpp/zend/file.lo
+-include php-cpp/zend/value.dep
+php-cpp/zend/value.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/value.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/value.cpp -o php-cpp/zend/value.lo  -MMD -MF php-cpp/zend/value.dep -MT php-cpp/zend/value.lo
+-include php-cpp/zend/inivalue.dep
+php-cpp/zend/inivalue.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/inivalue.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/inivalue.cpp -o php-cpp/zend/inivalue.lo  -MMD -MF php-cpp/zend/inivalue.dep -MT php-cpp/zend/inivalue.lo
+-include php-cpp/zend/stream.dep
+php-cpp/zend/stream.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/stream.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/stream.cpp -o php-cpp/zend/stream.lo  -MMD -MF php-cpp/zend/stream.dep -MT php-cpp/zend/stream.lo
+-include php-cpp/zend/ini.dep
+php-cpp/zend/ini.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/ini.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/ini.cpp -o php-cpp/zend/ini.lo  -MMD -MF php-cpp/zend/ini.dep -MT php-cpp/zend/ini.lo
+-include php-cpp/zend/iteratorimpl.dep
+php-cpp/zend/iteratorimpl.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/iteratorimpl.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/iteratorimpl.cpp -o php-cpp/zend/iteratorimpl.lo  -MMD -MF php-cpp/zend/iteratorimpl.dep -MT php-cpp/zend/iteratorimpl.lo
+-include php-cpp/zend/streams.dep
+php-cpp/zend/streams.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/streams.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/streams.cpp -o php-cpp/zend/streams.lo  -MMD -MF php-cpp/zend/streams.dep -MT php-cpp/zend/streams.lo
+-include php-cpp/zend/callable.dep
+php-cpp/zend/callable.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/callable.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/callable.cpp -o php-cpp/zend/callable.lo  -MMD -MF php-cpp/zend/callable.dep -MT php-cpp/zend/callable.lo
+-include php-cpp/zend/exception_handler.dep
+php-cpp/zend/exception_handler.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exception_handler.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/exception_handler.cpp -o php-cpp/zend/exception_handler.lo  -MMD -MF php-cpp/zend/exception_handler.dep -MT php-cpp/zend/exception_handler.lo
+-include php-cpp/zend/classimpl.dep
+php-cpp/zend/classimpl.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/classimpl.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/classimpl.cpp -o php-cpp/zend/classimpl.lo  -MMD -MF php-cpp/zend/classimpl.dep -MT php-cpp/zend/classimpl.lo
+-include php-cpp/zend/streambuf.dep
+php-cpp/zend/streambuf.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/streambuf.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/streambuf.cpp -o php-cpp/zend/streambuf.lo  -MMD -MF php-cpp/zend/streambuf.dep -MT php-cpp/zend/streambuf.lo
+-include php-cpp/zend/classbase.dep
+php-cpp/zend/classbase.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/classbase.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/classbase.cpp -o php-cpp/zend/classbase.lo  -MMD -MF php-cpp/zend/classbase.dep -MT php-cpp/zend/classbase.lo
+-include php-cpp/zend/constantfuncs.dep
+php-cpp/zend/constantfuncs.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/constantfuncs.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/constantfuncs.cpp -o php-cpp/zend/constantfuncs.lo  -MMD -MF php-cpp/zend/constantfuncs.dep -MT php-cpp/zend/constantfuncs.lo
+-include php-cpp/zend/global.dep
+php-cpp/zend/global.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/global.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/global.cpp -o php-cpp/zend/global.lo  -MMD -MF php-cpp/zend/global.dep -MT php-cpp/zend/global.lo
+-include php-cpp/zend/functor.dep
+php-cpp/zend/functor.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/functor.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/functor.cpp -o php-cpp/zend/functor.lo  -MMD -MF php-cpp/zend/functor.dep -MT php-cpp/zend/functor.lo
+-include php-cpp/zend/constant.dep
+php-cpp/zend/constant.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/constant.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/constant.cpp -o php-cpp/zend/constant.lo  -MMD -MF php-cpp/zend/constant.dep -MT php-cpp/zend/constant.lo
+-include php-cpp/zend/valueiterator.dep
+php-cpp/zend/valueiterator.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/valueiterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/valueiterator.cpp -o php-cpp/zend/valueiterator.lo  -MMD -MF php-cpp/zend/valueiterator.dep -MT php-cpp/zend/valueiterator.lo
+-include php-cpp/zend/eval.dep
+php-cpp/zend/eval.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/eval.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/zend/eval.cpp -o php-cpp/zend/eval.lo  -MMD -MF php-cpp/zend/eval.dep -MT php-cpp/zend/eval.lo
+-include php-cpp/common/modifiers.dep
+php-cpp/common/modifiers.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/common/modifiers.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/common/modifiers.cpp -o php-cpp/common/modifiers.lo  -MMD -MF php-cpp/common/modifiers.dep -MT php-cpp/common/modifiers.lo
+-include php-cpp/common/streambuf.dep
+php-cpp/common/streambuf.lo: /Users/ijonic/projects/php-libgeodesk/php-cpp/common/streambuf.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/php-cpp/common/streambuf.cpp -o php-cpp/common/streambuf.lo  -MMD -MF php-cpp/common/streambuf.dep -MT php-cpp/common/streambuf.lo
+-include libgeodesk/src/clarisma/libero/FreeStore.dep
+libgeodesk/src/clarisma/libero/FreeStore.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore.cpp -o libgeodesk/src/clarisma/libero/FreeStore.lo  -MMD -MF libgeodesk/src/clarisma/libero/FreeStore.dep -MT libgeodesk/src/clarisma/libero/FreeStore.lo
+-include libgeodesk/src/clarisma/libero/FreeStore_Transaction.dep
+libgeodesk/src/clarisma/libero/FreeStore_Transaction.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore_Transaction.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore_Transaction.cpp -o libgeodesk/src/clarisma/libero/FreeStore_Transaction.lo  -MMD -MF libgeodesk/src/clarisma/libero/FreeStore_Transaction.dep -MT libgeodesk/src/clarisma/libero/FreeStore_Transaction.lo
+-include libgeodesk/src/clarisma/libero/FreeStore_Journal.dep
+libgeodesk/src/clarisma/libero/FreeStore_Journal.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore_Journal.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/libero/FreeStore_Journal.cpp -o libgeodesk/src/clarisma/libero/FreeStore_Journal.lo  -MMD -MF libgeodesk/src/clarisma/libero/FreeStore_Journal.dep -MT libgeodesk/src/clarisma/libero/FreeStore_Journal.lo
+-include libgeodesk/src/clarisma/validate/FileSizeParser.dep
+libgeodesk/src/clarisma/validate/FileSizeParser.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/validate/FileSizeParser.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/validate/FileSizeParser.cpp -o libgeodesk/src/clarisma/validate/FileSizeParser.lo  -MMD -MF libgeodesk/src/clarisma/validate/FileSizeParser.dep -MT libgeodesk/src/clarisma/validate/FileSizeParser.lo
+-include libgeodesk/src/clarisma/validate/Checker.dep
+libgeodesk/src/clarisma/validate/Checker.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/validate/Checker.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/validate/Checker.cpp -o libgeodesk/src/clarisma/validate/Checker.lo  -MMD -MF libgeodesk/src/clarisma/validate/Checker.dep -MT libgeodesk/src/clarisma/validate/Checker.lo
+-include libgeodesk/src/clarisma/alloc/Arena.dep
+libgeodesk/src/clarisma/alloc/Arena.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/alloc/Arena.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/alloc/Arena.cpp -o libgeodesk/src/clarisma/alloc/Arena.lo  -MMD -MF libgeodesk/src/clarisma/alloc/Arena.dep -MT libgeodesk/src/clarisma/alloc/Arena.lo
+-include libgeodesk/src/clarisma/util/PropertiesParser.dep
+libgeodesk/src/clarisma/util/PropertiesParser.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/PropertiesParser.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/PropertiesParser.cpp -o libgeodesk/src/clarisma/util/PropertiesParser.lo  -MMD -MF libgeodesk/src/clarisma/util/PropertiesParser.dep -MT libgeodesk/src/clarisma/util/PropertiesParser.lo
+-include libgeodesk/src/clarisma/util/DynamicBuffer.dep
+libgeodesk/src/clarisma/util/DynamicBuffer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/DynamicBuffer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/DynamicBuffer.cpp -o libgeodesk/src/clarisma/util/DynamicBuffer.lo  -MMD -MF libgeodesk/src/clarisma/util/DynamicBuffer.dep -MT libgeodesk/src/clarisma/util/DynamicBuffer.lo
+-include libgeodesk/src/clarisma/util/BufferWriter.dep
+libgeodesk/src/clarisma/util/BufferWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/BufferWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/BufferWriter.cpp -o libgeodesk/src/clarisma/util/BufferWriter.lo  -MMD -MF libgeodesk/src/clarisma/util/BufferWriter.dep -MT libgeodesk/src/clarisma/util/BufferWriter.lo
+-include libgeodesk/src/clarisma/util/Strings.dep
+libgeodesk/src/clarisma/util/Strings.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Strings.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Strings.cpp -o libgeodesk/src/clarisma/util/Strings.lo  -MMD -MF libgeodesk/src/clarisma/util/Strings.dep -MT libgeodesk/src/clarisma/util/Strings.lo
+-include libgeodesk/src/clarisma/util/Buffer.dep
+libgeodesk/src/clarisma/util/Buffer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Buffer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Buffer.cpp -o libgeodesk/src/clarisma/util/Buffer.lo  -MMD -MF libgeodesk/src/clarisma/util/Buffer.dep -MT libgeodesk/src/clarisma/util/Buffer.lo
+-include libgeodesk/src/clarisma/util/UUID.dep
+libgeodesk/src/clarisma/util/UUID.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/UUID.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/UUID.cpp -o libgeodesk/src/clarisma/util/UUID.lo  -MMD -MF libgeodesk/src/clarisma/util/UUID.dep -MT libgeodesk/src/clarisma/util/UUID.lo
+-include libgeodesk/src/clarisma/util/Xml.dep
+libgeodesk/src/clarisma/util/Xml.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Xml.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Xml.cpp -o libgeodesk/src/clarisma/util/Xml.lo  -MMD -MF libgeodesk/src/clarisma/util/Xml.dep -MT libgeodesk/src/clarisma/util/Xml.lo
+-include libgeodesk/src/clarisma/util/DateTime.dep
+libgeodesk/src/clarisma/util/DateTime.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/DateTime.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/DateTime.cpp -o libgeodesk/src/clarisma/util/DateTime.lo  -MMD -MF libgeodesk/src/clarisma/util/DateTime.dep -MT libgeodesk/src/clarisma/util/DateTime.lo
+-include libgeodesk/src/clarisma/util/Json.dep
+libgeodesk/src/clarisma/util/Json.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Json.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Json.cpp -o libgeodesk/src/clarisma/util/Json.lo  -MMD -MF libgeodesk/src/clarisma/util/Json.dep -MT libgeodesk/src/clarisma/util/Json.lo
+-include libgeodesk/src/clarisma/util/Parser.dep
+libgeodesk/src/clarisma/util/Parser.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Parser.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Parser.cpp -o libgeodesk/src/clarisma/util/Parser.lo  -MMD -MF libgeodesk/src/clarisma/util/Parser.dep -MT libgeodesk/src/clarisma/util/Parser.lo
+-include libgeodesk/src/clarisma/util/SimpleXmlParser.dep
+libgeodesk/src/clarisma/util/SimpleXmlParser.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/SimpleXmlParser.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/SimpleXmlParser.cpp -o libgeodesk/src/clarisma/util/SimpleXmlParser.lo  -MMD -MF libgeodesk/src/clarisma/util/SimpleXmlParser.dep -MT libgeodesk/src/clarisma/util/SimpleXmlParser.lo
+-include libgeodesk/src/clarisma/util/Unicode.dep
+libgeodesk/src/clarisma/util/Unicode.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Unicode.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Unicode.cpp -o libgeodesk/src/clarisma/util/Unicode.lo  -MMD -MF libgeodesk/src/clarisma/util/Unicode.dep -MT libgeodesk/src/clarisma/util/Unicode.lo
+-include libgeodesk/src/clarisma/util/Crc32C.dep
+libgeodesk/src/clarisma/util/Crc32C.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Crc32C.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/util/Crc32C.cpp -o libgeodesk/src/clarisma/util/Crc32C.lo  -MMD -MF libgeodesk/src/clarisma/util/Crc32C.dep -MT libgeodesk/src/clarisma/util/Crc32C.lo
+-include libgeodesk/src/clarisma/io/FileLock.dep
+libgeodesk/src/clarisma/io/FileLock.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileLock.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileLock.cpp -o libgeodesk/src/clarisma/io/FileLock.lo  -MMD -MF libgeodesk/src/clarisma/io/FileLock.dep -MT libgeodesk/src/clarisma/io/FileLock.lo
+-include libgeodesk/src/clarisma/io/FileTime.dep
+libgeodesk/src/clarisma/io/FileTime.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileTime.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileTime.cpp -o libgeodesk/src/clarisma/io/FileTime.lo  -MMD -MF libgeodesk/src/clarisma/io/FileTime.dep -MT libgeodesk/src/clarisma/io/FileTime.lo
+-include libgeodesk/src/clarisma/io/MappedFile.dep
+libgeodesk/src/clarisma/io/MappedFile.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/MappedFile.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/MappedFile.cpp -o libgeodesk/src/clarisma/io/MappedFile.lo  -MMD -MF libgeodesk/src/clarisma/io/MappedFile.dep -MT libgeodesk/src/clarisma/io/MappedFile.lo
+-include libgeodesk/src/clarisma/io/FilePath.dep
+libgeodesk/src/clarisma/io/FilePath.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FilePath.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FilePath.cpp -o libgeodesk/src/clarisma/io/FilePath.lo  -MMD -MF libgeodesk/src/clarisma/io/FilePath.dep -MT libgeodesk/src/clarisma/io/FilePath.lo
+-include libgeodesk/src/clarisma/io/ExpandableMappedFile.dep
+libgeodesk/src/clarisma/io/ExpandableMappedFile.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/ExpandableMappedFile.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/ExpandableMappedFile.cpp -o libgeodesk/src/clarisma/io/ExpandableMappedFile.lo  -MMD -MF libgeodesk/src/clarisma/io/ExpandableMappedFile.dep -MT libgeodesk/src/clarisma/io/ExpandableMappedFile.lo
+-include libgeodesk/src/clarisma/io/FileSystem.dep
+libgeodesk/src/clarisma/io/FileSystem.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileSystem.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileSystem.cpp -o libgeodesk/src/clarisma/io/FileSystem.lo  -MMD -MF libgeodesk/src/clarisma/io/FileSystem.dep -MT libgeodesk/src/clarisma/io/FileSystem.lo
+-include libgeodesk/src/clarisma/io/File.dep
+libgeodesk/src/clarisma/io/File.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/File.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/File.cpp -o libgeodesk/src/clarisma/io/File.lo  -MMD -MF libgeodesk/src/clarisma/io/File.dep -MT libgeodesk/src/clarisma/io/File.lo
+-include libgeodesk/src/clarisma/io/FileHandle.dep
+libgeodesk/src/clarisma/io/FileHandle.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileHandle.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/FileHandle.cpp -o libgeodesk/src/clarisma/io/FileHandle.lo  -MMD -MF libgeodesk/src/clarisma/io/FileHandle.dep -MT libgeodesk/src/clarisma/io/FileHandle.lo
+-include libgeodesk/src/clarisma/io/IOException.dep
+libgeodesk/src/clarisma/io/IOException.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/IOException.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/io/IOException.cpp -o libgeodesk/src/clarisma/io/IOException.lo  -MMD -MF libgeodesk/src/clarisma/io/IOException.dep -MT libgeodesk/src/clarisma/io/IOException.lo
+-include libgeodesk/src/clarisma/cli/CliHelp.dep
+libgeodesk/src/clarisma/cli/CliHelp.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliHelp.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliHelp.cpp -o libgeodesk/src/clarisma/cli/CliHelp.lo  -MMD -MF libgeodesk/src/clarisma/cli/CliHelp.dep -MT libgeodesk/src/clarisma/cli/CliHelp.lo
+-include libgeodesk/src/clarisma/cli/ConsoleBuffer.dep
+libgeodesk/src/clarisma/cli/ConsoleBuffer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/ConsoleBuffer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/ConsoleBuffer.cpp -o libgeodesk/src/clarisma/cli/ConsoleBuffer.lo  -MMD -MF libgeodesk/src/clarisma/cli/ConsoleBuffer.dep -MT libgeodesk/src/clarisma/cli/ConsoleBuffer.lo
+-include libgeodesk/src/clarisma/cli/Console.dep
+libgeodesk/src/clarisma/cli/Console.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/Console.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/Console.cpp -o libgeodesk/src/clarisma/cli/Console.lo  -MMD -MF libgeodesk/src/clarisma/cli/Console.dep -MT libgeodesk/src/clarisma/cli/Console.lo
+-include libgeodesk/src/clarisma/cli/CliApplication.dep
+libgeodesk/src/clarisma/cli/CliApplication.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliApplication.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliApplication.cpp -o libgeodesk/src/clarisma/cli/CliApplication.lo  -MMD -MF libgeodesk/src/clarisma/cli/CliApplication.dep -MT libgeodesk/src/clarisma/cli/CliApplication.lo
+-include libgeodesk/src/clarisma/cli/CliCommandConfigurator.dep
+libgeodesk/src/clarisma/cli/CliCommandConfigurator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliCommandConfigurator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliCommandConfigurator.cpp -o libgeodesk/src/clarisma/cli/CliCommandConfigurator.lo  -MMD -MF libgeodesk/src/clarisma/cli/CliCommandConfigurator.dep -MT libgeodesk/src/clarisma/cli/CliCommandConfigurator.lo
+-include libgeodesk/src/clarisma/cli/ConsoleWriter.dep
+libgeodesk/src/clarisma/cli/ConsoleWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/ConsoleWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/ConsoleWriter.cpp -o libgeodesk/src/clarisma/cli/ConsoleWriter.lo  -MMD -MF libgeodesk/src/clarisma/cli/ConsoleWriter.dep -MT libgeodesk/src/clarisma/cli/ConsoleWriter.lo
+-include libgeodesk/src/clarisma/cli/CliCommand.dep
+libgeodesk/src/clarisma/cli/CliCommand.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliCommand.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/cli/CliCommand.cpp -o libgeodesk/src/clarisma/cli/CliCommand.lo  -MMD -MF libgeodesk/src/clarisma/cli/CliCommand.dep -MT libgeodesk/src/clarisma/cli/CliCommand.lo
+-include libgeodesk/src/clarisma/math/Decimal.dep
+libgeodesk/src/clarisma/math/Decimal.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/math/Decimal.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/math/Decimal.cpp -o libgeodesk/src/clarisma/math/Decimal.lo  -MMD -MF libgeodesk/src/clarisma/math/Decimal.dep -MT libgeodesk/src/clarisma/math/Decimal.lo
+-include libgeodesk/src/clarisma/math/Math.dep
+libgeodesk/src/clarisma/math/Math.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/math/Math.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/math/Math.cpp -o libgeodesk/src/clarisma/math/Math.lo  -MMD -MF libgeodesk/src/clarisma/math/Math.dep -MT libgeodesk/src/clarisma/math/Math.lo
+-include libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.dep
+libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.cpp -o libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.lo  -MMD -MF libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.dep -MT libgeodesk/src/clarisma/sys/SystemInfo_maxMemory.lo
+-include libgeodesk/src/clarisma/sys/SystemInfo.dep
+libgeodesk/src/clarisma/sys/SystemInfo.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/sys/SystemInfo.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/sys/SystemInfo.cpp -o libgeodesk/src/clarisma/sys/SystemInfo.lo  -MMD -MF libgeodesk/src/clarisma/sys/SystemInfo.dep -MT libgeodesk/src/clarisma/sys/SystemInfo.lo
+-include libgeodesk/src/clarisma/text/Highlighter.dep
+libgeodesk/src/clarisma/text/Highlighter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Highlighter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Highlighter.cpp -o libgeodesk/src/clarisma/text/Highlighter.lo  -MMD -MF libgeodesk/src/clarisma/text/Highlighter.dep -MT libgeodesk/src/clarisma/text/Highlighter.lo
+-include libgeodesk/src/clarisma/text/TextTemplate.dep
+libgeodesk/src/clarisma/text/TextTemplate.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/TextTemplate.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/TextTemplate.cpp -o libgeodesk/src/clarisma/text/TextTemplate.lo  -MMD -MF libgeodesk/src/clarisma/text/TextTemplate.dep -MT libgeodesk/src/clarisma/text/TextTemplate.lo
+-include libgeodesk/src/clarisma/text/Format.dep
+libgeodesk/src/clarisma/text/Format.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Format.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Format.cpp -o libgeodesk/src/clarisma/text/Format.lo  -MMD -MF libgeodesk/src/clarisma/text/Format.dep -MT libgeodesk/src/clarisma/text/Format.lo
+-include libgeodesk/src/clarisma/text/Csv.dep
+libgeodesk/src/clarisma/text/Csv.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Csv.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Csv.cpp -o libgeodesk/src/clarisma/text/Csv.lo  -MMD -MF libgeodesk/src/clarisma/text/Csv.dep -MT libgeodesk/src/clarisma/text/Csv.lo
+-include libgeodesk/src/clarisma/text/Table.dep
+libgeodesk/src/clarisma/text/Table.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Table.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/text/Table.cpp -o libgeodesk/src/clarisma/text/Table.lo  -MMD -MF libgeodesk/src/clarisma/text/Table.dep -MT libgeodesk/src/clarisma/text/Table.lo
+-include libgeodesk/src/clarisma/thread/TaskStatus.dep
+libgeodesk/src/clarisma/thread/TaskStatus.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/thread/TaskStatus.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/thread/TaskStatus.cpp -o libgeodesk/src/clarisma/thread/TaskStatus.lo  -MMD -MF libgeodesk/src/clarisma/thread/TaskStatus.dep -MT libgeodesk/src/clarisma/thread/TaskStatus.lo
+-include libgeodesk/src/clarisma/thread/Threads.dep
+libgeodesk/src/clarisma/thread/Threads.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/thread/Threads.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/thread/Threads.cpp -o libgeodesk/src/clarisma/thread/Threads.lo  -MMD -MF libgeodesk/src/clarisma/thread/Threads.dep -MT libgeodesk/src/clarisma/thread/Threads.lo
+-include libgeodesk/src/clarisma/store/IndexFile.dep
+libgeodesk/src/clarisma/store/IndexFile.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/store/IndexFile.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/store/IndexFile.cpp -o libgeodesk/src/clarisma/store/IndexFile.lo  -MMD -MF libgeodesk/src/clarisma/store/IndexFile.dep -MT libgeodesk/src/clarisma/store/IndexFile.lo
+-include libgeodesk/src/clarisma/store/PileFile.dep
+libgeodesk/src/clarisma/store/PileFile.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/store/PileFile.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/clarisma/store/PileFile.cpp -o libgeodesk/src/clarisma/store/PileFile.lo  -MMD -MF libgeodesk/src/clarisma/store/PileFile.dep -MT libgeodesk/src/clarisma/store/PileFile.lo
+-include libgeodesk/src/match/OpGraph.dep
+libgeodesk/src/match/OpGraph.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/OpGraph.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/OpGraph.cpp -o libgeodesk/src/match/OpGraph.lo  -MMD -MF libgeodesk/src/match/OpGraph.dep -MT libgeodesk/src/match/OpGraph.lo
+-include libgeodesk/src/match/MatcherEngine.dep
+libgeodesk/src/match/MatcherEngine.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherEngine.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherEngine.cpp -o libgeodesk/src/match/MatcherEngine.lo  -MMD -MF libgeodesk/src/match/MatcherEngine.dep -MT libgeodesk/src/match/MatcherEngine.lo
+-include libgeodesk/src/match/MatcherDecoder.dep
+libgeodesk/src/match/MatcherDecoder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherDecoder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherDecoder.cpp -o libgeodesk/src/match/MatcherDecoder.lo  -MMD -MF libgeodesk/src/match/MatcherDecoder.dep -MT libgeodesk/src/match/MatcherDecoder.lo
+-include libgeodesk/src/match/MatcherValidator.dep
+libgeodesk/src/match/MatcherValidator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherValidator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherValidator.cpp -o libgeodesk/src/match/MatcherValidator.lo  -MMD -MF libgeodesk/src/match/MatcherValidator.dep -MT libgeodesk/src/match/MatcherValidator.lo
+-include libgeodesk/src/match/MatcherParser.dep
+libgeodesk/src/match/MatcherParser.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherParser.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherParser.cpp -o libgeodesk/src/match/MatcherParser.lo  -MMD -MF libgeodesk/src/match/MatcherParser.dep -MT libgeodesk/src/match/MatcherParser.lo
+-include libgeodesk/src/match/Matcher.dep
+libgeodesk/src/match/Matcher.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/Matcher.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/Matcher.cpp -o libgeodesk/src/match/Matcher.lo  -MMD -MF libgeodesk/src/match/Matcher.dep -MT libgeodesk/src/match/Matcher.lo
+-include libgeodesk/src/match/MatcherEmitter.dep
+libgeodesk/src/match/MatcherEmitter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherEmitter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherEmitter.cpp -o libgeodesk/src/match/MatcherEmitter.lo  -MMD -MF libgeodesk/src/match/MatcherEmitter.dep -MT libgeodesk/src/match/MatcherEmitter.lo
+-include libgeodesk/src/match/Selector.dep
+libgeodesk/src/match/Selector.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/Selector.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/Selector.cpp -o libgeodesk/src/match/Selector.lo  -MMD -MF libgeodesk/src/match/Selector.dep -MT libgeodesk/src/match/Selector.lo
+-include libgeodesk/src/match/TagClause.dep
+libgeodesk/src/match/TagClause.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/TagClause.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/TagClause.cpp -o libgeodesk/src/match/TagClause.lo  -MMD -MF libgeodesk/src/match/TagClause.dep -MT libgeodesk/src/match/TagClause.lo
+-include libgeodesk/src/match/MatcherCompiler.dep
+libgeodesk/src/match/MatcherCompiler.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherCompiler.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/match/MatcherCompiler.cpp -o libgeodesk/src/match/MatcherCompiler.lo  -MMD -MF libgeodesk/src/match/MatcherCompiler.dep -MT libgeodesk/src/match/MatcherCompiler.lo
+-include libgeodesk/src/geom/geos/Geos.dep
+libgeodesk/src/geom/geos/Geos.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/geos/Geos.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/geos/Geos.cpp -o libgeodesk/src/geom/geos/Geos.lo  -MMD -MF libgeodesk/src/geom/geos/Geos.dep -MT libgeodesk/src/geom/geos/Geos.lo
+-include libgeodesk/src/geom/Length.dep
+libgeodesk/src/geom/Length.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Length.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Length.cpp -o libgeodesk/src/geom/Length.lo  -MMD -MF libgeodesk/src/geom/Length.dep -MT libgeodesk/src/geom/Length.lo
+-include libgeodesk/src/geom/algorithms.dep
+libgeodesk/src/geom/algorithms.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/algorithms.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/algorithms.cpp -o libgeodesk/src/geom/algorithms.lo  -MMD -MF libgeodesk/src/geom/algorithms.dep -MT libgeodesk/src/geom/algorithms.lo
+-include libgeodesk/src/geom/Box.dep
+libgeodesk/src/geom/Box.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Box.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Box.cpp -o libgeodesk/src/geom/Box.lo  -MMD -MF libgeodesk/src/geom/Box.dep -MT libgeodesk/src/geom/Box.lo
+-include libgeodesk/src/geom/LengthUnit.dep
+libgeodesk/src/geom/LengthUnit.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LengthUnit.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LengthUnit.cpp -o libgeodesk/src/geom/LengthUnit.lo  -MMD -MF libgeodesk/src/geom/LengthUnit.dep -MT libgeodesk/src/geom/LengthUnit.lo
+-include libgeodesk/src/geom/polygon/RingAssigner.dep
+libgeodesk/src/geom/polygon/RingAssigner.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingAssigner.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingAssigner.cpp -o libgeodesk/src/geom/polygon/RingAssigner.lo  -MMD -MF libgeodesk/src/geom/polygon/RingAssigner.dep -MT libgeodesk/src/geom/polygon/RingAssigner.lo
+-include libgeodesk/src/geom/polygon/Ring.dep
+libgeodesk/src/geom/polygon/Ring.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Ring.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Ring.cpp -o libgeodesk/src/geom/polygon/Ring.lo  -MMD -MF libgeodesk/src/geom/polygon/Ring.dep -MT libgeodesk/src/geom/polygon/Ring.lo
+-include libgeodesk/src/geom/polygon/RingMerger.dep
+libgeodesk/src/geom/polygon/RingMerger.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingMerger.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingMerger.cpp -o libgeodesk/src/geom/polygon/RingMerger.lo  -MMD -MF libgeodesk/src/geom/polygon/RingMerger.dep -MT libgeodesk/src/geom/polygon/RingMerger.lo
+-include libgeodesk/src/geom/polygon/Segment.dep
+libgeodesk/src/geom/polygon/Segment.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Segment.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Segment.cpp -o libgeodesk/src/geom/polygon/Segment.lo  -MMD -MF libgeodesk/src/geom/polygon/Segment.dep -MT libgeodesk/src/geom/polygon/Segment.lo
+-include libgeodesk/src/geom/polygon/Polygonizer.dep
+libgeodesk/src/geom/polygon/Polygonizer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Polygonizer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/Polygonizer.cpp -o libgeodesk/src/geom/polygon/Polygonizer.lo  -MMD -MF libgeodesk/src/geom/polygon/Polygonizer.dep -MT libgeodesk/src/geom/polygon/Polygonizer.lo
+-include libgeodesk/src/geom/polygon/RingBuilder.dep
+libgeodesk/src/geom/polygon/RingBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/polygon/RingBuilder.cpp -o libgeodesk/src/geom/polygon/RingBuilder.lo  -MMD -MF libgeodesk/src/geom/polygon/RingBuilder.dep -MT libgeodesk/src/geom/polygon/RingBuilder.lo
+-include libgeodesk/src/geom/LineSegment.dep
+libgeodesk/src/geom/LineSegment.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LineSegment.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LineSegment.cpp -o libgeodesk/src/geom/LineSegment.lo  -MMD -MF libgeodesk/src/geom/LineSegment.dep -MT libgeodesk/src/geom/LineSegment.lo
+-include libgeodesk/src/geom/LambertArea.dep
+libgeodesk/src/geom/LambertArea.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LambertArea.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/LambertArea.cpp -o libgeodesk/src/geom/LambertArea.lo  -MMD -MF libgeodesk/src/geom/LambertArea.dep -MT libgeodesk/src/geom/LambertArea.lo
+-include libgeodesk/src/geom/OgrGeometryBuilder.dep
+libgeodesk/src/geom/OgrGeometryBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/OgrGeometryBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/OgrGeometryBuilder.cpp -o libgeodesk/src/geom/OgrGeometryBuilder.lo  -MMD -MF libgeodesk/src/geom/OgrGeometryBuilder.dep -MT libgeodesk/src/geom/OgrGeometryBuilder.lo
+-include libgeodesk/src/geom/OmtTreeBuilder.dep
+libgeodesk/src/geom/OmtTreeBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/OmtTreeBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/OmtTreeBuilder.cpp -o libgeodesk/src/geom/OmtTreeBuilder.lo  -MMD -MF libgeodesk/src/geom/OmtTreeBuilder.dep -MT libgeodesk/src/geom/OmtTreeBuilder.lo
+-include libgeodesk/src/geom/Distance.dep
+libgeodesk/src/geom/Distance.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Distance.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Distance.cpp -o libgeodesk/src/geom/Distance.lo  -MMD -MF libgeodesk/src/geom/Distance.dep -MT libgeodesk/src/geom/Distance.lo
+-include libgeodesk/src/geom/index/CoordSequenceSlicer.dep
+libgeodesk/src/geom/index/CoordSequenceSlicer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/CoordSequenceSlicer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/CoordSequenceSlicer.cpp -o libgeodesk/src/geom/index/CoordSequenceSlicer.lo  -MMD -MF libgeodesk/src/geom/index/CoordSequenceSlicer.dep -MT libgeodesk/src/geom/index/CoordSequenceSlicer.lo
+-include libgeodesk/src/geom/index/RTree.dep
+libgeodesk/src/geom/index/RTree.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/RTree.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/RTree.cpp -o libgeodesk/src/geom/index/RTree.lo  -MMD -MF libgeodesk/src/geom/index/RTree.dep -MT libgeodesk/src/geom/index/RTree.lo
+-include libgeodesk/src/geom/index/MCIndexBuilder.dep
+libgeodesk/src/geom/index/MCIndexBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MCIndexBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MCIndexBuilder.cpp -o libgeodesk/src/geom/index/MCIndexBuilder.lo  -MMD -MF libgeodesk/src/geom/index/MCIndexBuilder.dep -MT libgeodesk/src/geom/index/MCIndexBuilder.lo
+-include libgeodesk/src/geom/index/MonotoneChain.dep
+libgeodesk/src/geom/index/MonotoneChain.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MonotoneChain.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MonotoneChain.cpp -o libgeodesk/src/geom/index/MonotoneChain.lo  -MMD -MF libgeodesk/src/geom/index/MonotoneChain.dep -MT libgeodesk/src/geom/index/MonotoneChain.lo
+-include libgeodesk/src/geom/index/MCIndex.dep
+libgeodesk/src/geom/index/MCIndex.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MCIndex.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/MCIndex.cpp -o libgeodesk/src/geom/index/MCIndex.lo  -MMD -MF libgeodesk/src/geom/index/MCIndex.dep -MT libgeodesk/src/geom/index/MCIndex.lo
+-include libgeodesk/src/geom/index/WaySlicer.dep
+libgeodesk/src/geom/index/WaySlicer.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/WaySlicer.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/WaySlicer.cpp -o libgeodesk/src/geom/index/WaySlicer.lo  -MMD -MF libgeodesk/src/geom/index/WaySlicer.dep -MT libgeodesk/src/geom/index/WaySlicer.lo
+-include libgeodesk/src/geom/index/HilbertTreeBuilder.dep
+libgeodesk/src/geom/index/HilbertTreeBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/HilbertTreeBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/index/HilbertTreeBuilder.cpp -o libgeodesk/src/geom/index/HilbertTreeBuilder.lo  -MMD -MF libgeodesk/src/geom/index/HilbertTreeBuilder.dep -MT libgeodesk/src/geom/index/HilbertTreeBuilder.lo
+-include libgeodesk/src/geom/Tile.dep
+libgeodesk/src/geom/Tile.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Tile.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Tile.cpp -o libgeodesk/src/geom/Tile.lo  -MMD -MF libgeodesk/src/geom/Tile.dep -MT libgeodesk/src/geom/Tile.lo
+-include libgeodesk/src/geom/Centroid.dep
+libgeodesk/src/geom/Centroid.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Centroid.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Centroid.cpp -o libgeodesk/src/geom/Centroid.lo  -MMD -MF libgeodesk/src/geom/Centroid.dep -MT libgeodesk/src/geom/Centroid.lo
+-include libgeodesk/src/geom/Area.dep
+libgeodesk/src/geom/Area.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Area.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/Area.cpp -o libgeodesk/src/geom/Area.lo  -MMD -MF libgeodesk/src/geom/Area.dep -MT libgeodesk/src/geom/Area.lo
+-include libgeodesk/src/geom/GeometryBuilder.dep
+libgeodesk/src/geom/GeometryBuilder.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/GeometryBuilder.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/geom/GeometryBuilder.cpp -o libgeodesk/src/geom/GeometryBuilder.lo  -MMD -MF libgeodesk/src/geom/GeometryBuilder.dep -MT libgeodesk/src/geom/GeometryBuilder.lo
+-include libgeodesk/src/format/GeoJsonWriter.dep
+libgeodesk/src/format/GeoJsonWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/GeoJsonWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/GeoJsonWriter.cpp -o libgeodesk/src/format/GeoJsonWriter.lo  -MMD -MF libgeodesk/src/format/GeoJsonWriter.dep -MT libgeodesk/src/format/GeoJsonWriter.lo
+-include libgeodesk/src/format/KeySchema.dep
+libgeodesk/src/format/KeySchema.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/KeySchema.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/KeySchema.cpp -o libgeodesk/src/format/KeySchema.lo  -MMD -MF libgeodesk/src/format/KeySchema.dep -MT libgeodesk/src/format/KeySchema.lo
+-include libgeodesk/src/format/WktWriter.dep
+libgeodesk/src/format/WktWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/WktWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/WktWriter.cpp -o libgeodesk/src/format/WktWriter.lo  -MMD -MF libgeodesk/src/format/WktWriter.dep -MT libgeodesk/src/format/WktWriter.lo
+-include libgeodesk/src/format/CoordinateFormat.dep
+libgeodesk/src/format/CoordinateFormat.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/CoordinateFormat.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/CoordinateFormat.cpp -o libgeodesk/src/format/CoordinateFormat.lo  -MMD -MF libgeodesk/src/format/CoordinateFormat.dep -MT libgeodesk/src/format/CoordinateFormat.lo
+-include libgeodesk/src/format/GeometryWriter.dep
+libgeodesk/src/format/GeometryWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/GeometryWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/GeometryWriter.cpp -o libgeodesk/src/format/GeometryWriter.lo  -MMD -MF libgeodesk/src/format/GeometryWriter.dep -MT libgeodesk/src/format/GeometryWriter.lo
+-include libgeodesk/src/format/LeafletFormatter.dep
+libgeodesk/src/format/LeafletFormatter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/LeafletFormatter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/LeafletFormatter.cpp -o libgeodesk/src/format/LeafletFormatter.lo  -MMD -MF libgeodesk/src/format/LeafletFormatter.dep -MT libgeodesk/src/format/LeafletFormatter.lo
+-include libgeodesk/src/format/MapWriter.dep
+libgeodesk/src/format/MapWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/MapWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/MapWriter.cpp -o libgeodesk/src/format/MapWriter.lo  -MMD -MF libgeodesk/src/format/MapWriter.dep -MT libgeodesk/src/format/MapWriter.lo
+-include libgeodesk/src/format/FeatureWriter.dep
+libgeodesk/src/format/FeatureWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/FeatureWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/FeatureWriter.cpp -o libgeodesk/src/format/FeatureWriter.lo  -MMD -MF libgeodesk/src/format/FeatureWriter.dep -MT libgeodesk/src/format/FeatureWriter.lo
+-include libgeodesk/src/format/FeatureRow.dep
+libgeodesk/src/format/FeatureRow.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/FeatureRow.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/FeatureRow.cpp -o libgeodesk/src/format/FeatureRow.lo  -MMD -MF libgeodesk/src/format/FeatureRow.dep -MT libgeodesk/src/format/FeatureRow.lo
+-include libgeodesk/src/format/CsvWriter.dep
+libgeodesk/src/format/CsvWriter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/CsvWriter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/format/CsvWriter.cpp -o libgeodesk/src/format/CsvWriter.lo  -MMD -MF libgeodesk/src/format/CsvWriter.dep -MT libgeodesk/src/format/CsvWriter.lo
+-include libgeodesk/src/feature/FeatureIteratorBase.dep
+libgeodesk/src/feature/FeatureIteratorBase.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureIteratorBase.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureIteratorBase.cpp -o libgeodesk/src/feature/FeatureIteratorBase.lo  -MMD -MF libgeodesk/src/feature/FeatureIteratorBase.dep -MT libgeodesk/src/feature/FeatureIteratorBase.lo
+-include libgeodesk/src/feature/TagValue.dep
+libgeodesk/src/feature/TagValue.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagValue.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagValue.cpp -o libgeodesk/src/feature/TagValue.lo  -MMD -MF libgeodesk/src/feature/TagValue.dep -MT libgeodesk/src/feature/TagValue.lo
+-include libgeodesk/src/feature/MemberCollection.dep
+libgeodesk/src/feature/MemberCollection.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/MemberCollection.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/MemberCollection.cpp -o libgeodesk/src/feature/MemberCollection.lo  -MMD -MF libgeodesk/src/feature/MemberCollection.dep -MT libgeodesk/src/feature/MemberCollection.lo
+-include libgeodesk/src/feature/FeatureNodeIterator.dep
+libgeodesk/src/feature/FeatureNodeIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureNodeIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureNodeIterator.cpp -o libgeodesk/src/feature/FeatureNodeIterator.lo  -MMD -MF libgeodesk/src/feature/FeatureNodeIterator.dep -MT libgeodesk/src/feature/FeatureNodeIterator.lo
+-include libgeodesk/src/feature/FeaturePtr.dep
+libgeodesk/src/feature/FeaturePtr.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeaturePtr.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeaturePtr.cpp -o libgeodesk/src/feature/FeaturePtr.lo  -MMD -MF libgeodesk/src/feature/FeaturePtr.dep -MT libgeodesk/src/feature/FeaturePtr.lo
+-include libgeodesk/src/feature/StringTable.dep
+libgeodesk/src/feature/StringTable.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/StringTable.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/StringTable.cpp -o libgeodesk/src/feature/StringTable.lo  -MMD -MF libgeodesk/src/feature/StringTable.dep -MT libgeodesk/src/feature/StringTable.lo
+-include libgeodesk/src/feature/FeatureUtils.dep
+libgeodesk/src/feature/FeatureUtils.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureUtils.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureUtils.cpp -o libgeodesk/src/feature/FeatureUtils.lo  -MMD -MF libgeodesk/src/feature/FeatureUtils.dep -MT libgeodesk/src/feature/FeatureUtils.lo
+-include libgeodesk/src/feature/WayCoordinateIterator.dep
+libgeodesk/src/feature/WayCoordinateIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/WayCoordinateIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/WayCoordinateIterator.cpp -o libgeodesk/src/feature/WayCoordinateIterator.lo  -MMD -MF libgeodesk/src/feature/WayCoordinateIterator.dep -MT libgeodesk/src/feature/WayCoordinateIterator.lo
+-include libgeodesk/src/feature/ZoomLevels.dep
+libgeodesk/src/feature/ZoomLevels.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/ZoomLevels.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/ZoomLevels.cpp -o libgeodesk/src/feature/ZoomLevels.lo  -MMD -MF libgeodesk/src/feature/ZoomLevels.dep -MT libgeodesk/src/feature/ZoomLevels.lo
+-include libgeodesk/src/feature/Tags.dep
+libgeodesk/src/feature/Tags.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/Tags.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/Tags.cpp -o libgeodesk/src/feature/Tags.lo  -MMD -MF libgeodesk/src/feature/Tags.dep -MT libgeodesk/src/feature/Tags.lo
+-include libgeodesk/src/feature/ParentRelationIterator.dep
+libgeodesk/src/feature/ParentRelationIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/ParentRelationIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/ParentRelationIterator.cpp -o libgeodesk/src/feature/ParentRelationIterator.lo  -MMD -MF libgeodesk/src/feature/ParentRelationIterator.dep -MT libgeodesk/src/feature/ParentRelationIterator.lo
+-include libgeodesk/src/feature/FeatureStore.dep
+libgeodesk/src/feature/FeatureStore.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureStore.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureStore.cpp -o libgeodesk/src/feature/FeatureStore.lo  -MMD -MF libgeodesk/src/feature/FeatureStore.dep -MT libgeodesk/src/feature/FeatureStore.lo
+-include libgeodesk/src/feature/TagIterator.dep
+libgeodesk/src/feature/TagIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagIterator.cpp -o libgeodesk/src/feature/TagIterator.lo  -MMD -MF libgeodesk/src/feature/TagIterator.dep -MT libgeodesk/src/feature/TagIterator.lo
+-include libgeodesk/src/feature/FeatureStore_Transaction.dep
+libgeodesk/src/feature/FeatureStore_Transaction.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureStore_Transaction.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FeatureStore_Transaction.cpp -o libgeodesk/src/feature/FeatureStore_Transaction.lo  -MMD -MF libgeodesk/src/feature/FeatureStore_Transaction.dep -MT libgeodesk/src/feature/FeatureStore_Transaction.lo
+-include libgeodesk/src/feature/FastMemberIterator.dep
+libgeodesk/src/feature/FastMemberIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FastMemberIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/FastMemberIterator.cpp -o libgeodesk/src/feature/FastMemberIterator.lo  -MMD -MF libgeodesk/src/feature/FastMemberIterator.dep -MT libgeodesk/src/feature/FastMemberIterator.lo
+-include libgeodesk/src/feature/MemberIterator.dep
+libgeodesk/src/feature/MemberIterator.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/MemberIterator.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/MemberIterator.cpp -o libgeodesk/src/feature/MemberIterator.lo  -MMD -MF libgeodesk/src/feature/MemberIterator.dep -MT libgeodesk/src/feature/MemberIterator.lo
+-include libgeodesk/src/feature/TagTablePtr.dep
+libgeodesk/src/feature/TagTablePtr.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagTablePtr.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/feature/TagTablePtr.cpp -o libgeodesk/src/feature/TagTablePtr.lo  -MMD -MF libgeodesk/src/feature/TagTablePtr.dep -MT libgeodesk/src/feature/TagTablePtr.lo
+-include libgeodesk/src/filter/IntersectsFilter.dep
+libgeodesk/src/filter/IntersectsFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/IntersectsFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/IntersectsFilter.cpp -o libgeodesk/src/filter/IntersectsFilter.lo  -MMD -MF libgeodesk/src/filter/IntersectsFilter.dep -MT libgeodesk/src/filter/IntersectsFilter.lo
+-include libgeodesk/src/filter/PreparedFilterFactory.dep
+libgeodesk/src/filter/PreparedFilterFactory.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PreparedFilterFactory.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PreparedFilterFactory.cpp -o libgeodesk/src/filter/PreparedFilterFactory.lo  -MMD -MF libgeodesk/src/filter/PreparedFilterFactory.dep -MT libgeodesk/src/filter/PreparedFilterFactory.lo
+-include libgeodesk/src/filter/CrossesFilter.dep
+libgeodesk/src/filter/CrossesFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/CrossesFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/CrossesFilter.cpp -o libgeodesk/src/filter/CrossesFilter.lo  -MMD -MF libgeodesk/src/filter/CrossesFilter.dep -MT libgeodesk/src/filter/CrossesFilter.lo
+-include libgeodesk/src/filter/PointDistanceFilter.dep
+libgeodesk/src/filter/PointDistanceFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PointDistanceFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PointDistanceFilter.cpp -o libgeodesk/src/filter/PointDistanceFilter.lo  -MMD -MF libgeodesk/src/filter/PointDistanceFilter.dep -MT libgeodesk/src/filter/PointDistanceFilter.lo
+-include libgeodesk/src/filter/SpatialFilter.dep
+libgeodesk/src/filter/SpatialFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/SpatialFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/SpatialFilter.cpp -o libgeodesk/src/filter/SpatialFilter.lo  -MMD -MF libgeodesk/src/filter/SpatialFilter.dep -MT libgeodesk/src/filter/SpatialFilter.lo
+-include libgeodesk/src/filter/FeatureNodeFilter.dep
+libgeodesk/src/filter/FeatureNodeFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/FeatureNodeFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/FeatureNodeFilter.cpp -o libgeodesk/src/filter/FeatureNodeFilter.lo  -MMD -MF libgeodesk/src/filter/FeatureNodeFilter.dep -MT libgeodesk/src/filter/FeatureNodeFilter.lo
+-include libgeodesk/src/filter/ComboFilter.dep
+libgeodesk/src/filter/ComboFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ComboFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ComboFilter.cpp -o libgeodesk/src/filter/ComboFilter.lo  -MMD -MF libgeodesk/src/filter/ComboFilter.dep -MT libgeodesk/src/filter/ComboFilter.lo
+-include libgeodesk/src/filter/WayNodeFilter.dep
+libgeodesk/src/filter/WayNodeFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/WayNodeFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/WayNodeFilter.cpp -o libgeodesk/src/filter/WayNodeFilter.lo  -MMD -MF libgeodesk/src/filter/WayNodeFilter.dep -MT libgeodesk/src/filter/WayNodeFilter.lo
+-include libgeodesk/src/filter/Filter.dep
+libgeodesk/src/filter/Filter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/Filter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/Filter.cpp -o libgeodesk/src/filter/Filter.lo  -MMD -MF libgeodesk/src/filter/Filter.dep -MT libgeodesk/src/filter/Filter.lo
+-include libgeodesk/src/filter/PreparedSpatialFilter.dep
+libgeodesk/src/filter/PreparedSpatialFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PreparedSpatialFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/PreparedSpatialFilter.cpp -o libgeodesk/src/filter/PreparedSpatialFilter.lo  -MMD -MF libgeodesk/src/filter/PreparedSpatialFilter.dep -MT libgeodesk/src/filter/PreparedSpatialFilter.lo
+-include libgeodesk/src/filter/WithinFilter.dep
+libgeodesk/src/filter/WithinFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/WithinFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/WithinFilter.cpp -o libgeodesk/src/filter/WithinFilter.lo  -MMD -MF libgeodesk/src/filter/WithinFilter.dep -MT libgeodesk/src/filter/WithinFilter.lo
+-include libgeodesk/src/filter/Filters.dep
+libgeodesk/src/filter/Filters.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/Filters.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/Filters.cpp -o libgeodesk/src/filter/Filters.lo  -MMD -MF libgeodesk/src/filter/Filters.dep -MT libgeodesk/src/filter/Filters.lo
+-include libgeodesk/src/filter/ConnectedFilter.dep
+libgeodesk/src/filter/ConnectedFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ConnectedFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ConnectedFilter.cpp -o libgeodesk/src/filter/ConnectedFilter.lo  -MMD -MF libgeodesk/src/filter/ConnectedFilter.dep -MT libgeodesk/src/filter/ConnectedFilter.lo
+-include libgeodesk/src/filter/ContainsPointFilter.dep
+libgeodesk/src/filter/ContainsPointFilter.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ContainsPointFilter.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/filter/ContainsPointFilter.cpp -o libgeodesk/src/filter/ContainsPointFilter.lo  -MMD -MF libgeodesk/src/filter/ContainsPointFilter.dep -MT libgeodesk/src/filter/ContainsPointFilter.lo
+-include libgeodesk/src/query/Query.dep
+libgeodesk/src/query/Query.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/Query.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/Query.cpp -o libgeodesk/src/query/Query.lo  -MMD -MF libgeodesk/src/query/Query.dep -MT libgeodesk/src/query/Query.lo
+-include libgeodesk/src/query/TileQueryTask.dep
+libgeodesk/src/query/TileQueryTask.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/TileQueryTask.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/TileQueryTask.cpp -o libgeodesk/src/query/TileQueryTask.lo  -MMD -MF libgeodesk/src/query/TileQueryTask.dep -MT libgeodesk/src/query/TileQueryTask.lo
+-include libgeodesk/src/query/TileIndexWalker.dep
+libgeodesk/src/query/TileIndexWalker.lo: /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/TileIndexWalker.cpp
+	$(LIBTOOL) --tag=CXX --mode=compile $(CXX) -I. -I/Users/ijonic/projects/php-libgeodesk $(COMMON_FLAGS) $(CXXFLAGS_CLEAN) $(EXTRA_CXXFLAGS)  -std=c++20 -Wall -DBUILDING_PHPCPP -DZEND_COMPILE_DL_EXT=1 -c /Users/ijonic/projects/php-libgeodesk/libgeodesk/src/query/TileIndexWalker.cpp -o libgeodesk/src/query/TileIndexWalker.lo  -MMD -MF libgeodesk/src/query/TileIndexWalker.dep -MT libgeodesk/src/query/TileIndexWalker.lo
+$(phplibdir)/libgeodesk.la: ./libgeodesk.la
+	$(LIBTOOL) --tag=CC --mode=install cp ./libgeodesk.la $(phplibdir)
+
+./libgeodesk.la: $(shared_objects_libgeodesk) $(LIBGEODESK_SHARED_DEPENDENCIES)
+	$(LIBTOOL) --tag=CC --mode=link $(CC) -shared $(COMMON_FLAGS) $(CFLAGS_CLEAN) $(EXTRA_CFLAGS) $(LDFLAGS)  -o $@ -export-dynamic -avoid-version -prefer-pic -module -rpath $(phplibdir) $(EXTRA_LDFLAGS) $(shared_objects_libgeodesk) $(LIBGEODESK_SHARED_LIBADD)
+

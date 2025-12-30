@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="2.0" xmlns="http://pear.php.net/dtd/package-2.0"
+         xmlns:tasks="http://pear.php.net/dtd/tasks-1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://pear.php.net/dtd/tasks-1.0
+         http://pear.php.net/dtd/tasks-1.0.xsd
+         http://pear.php.net/dtd/package-2.0
+         http://pear.php.net/dtd/package-2.0.xsd">
+ <name>libgeodesk</name>
+ <channel>pecl.php.net</channel>
+ <summary>PHP extension for libgeodesk - fast spatial database for OpenStreetMap data</summary>
+ <description>PHP 8+ extension providing bindings for libgeodesk, a fast and storage-efficient geospatial database engine for OpenStreetMap data.</description>
+ <lead>
+  <name>Your Name</name>
+  <user>yourusername</user>
+  <email>your.email@example.com</email>
+  <active>yes</active>
+ </lead>
+ <date>2024-01-01</date>
+ <time>00:00:00</time>
+ <version>
+  <release>0.0.1</release>
+  <api>0.0.1</api>
+ </version>
+ <stability>
+  <release>beta</release>
+  <api>beta</api>
+ </stability>
+ <license uri="http://www.gnu.org/licenses/lgpl-3.0.html">LGPL-3.0</license>
+ <notes>
+Initial release of PHP bindings for libgeodesk.
+ </notes>
+ <contents>
+  <dir name="/">
+   <file name="config.m4" role="src" />
+   <file name="config.w32" role="src" />
+   <file name="CREDITS" role="doc" />
+   <file name="LICENSE" role="doc" />
+   <file name="README.md" role="doc" />
+   <dir name="src">
+    <file name="geodesk_extension.cpp" role="src" />
+    <file name="Features.cpp" role="src" />
+    <file name="Features.h" role="src" />
+    <file name="Feature.cpp" role="src" />
+    <file name="Feature.h" role="src" />
+    <file name="Relation.cpp" role="src" />
+    <file name="Relation.h" role="src" />
+    <file name="Query.cpp" role="src" />
+    <file name="Query.h" role="src" />
+   </dir>
+   <dir name="examples">
+    <file name="zurich_pubs.php" role="doc" />
+    <file name="cinemas_nearby.php" role="doc" />
+    <file name="bus_routes.php" role="doc" />
+    <file name="building_entrances.php" role="doc" />
+   </dir>
+   <dir name="tests">
+    <file name="001.phpt" role="test" />
+   </dir>
+  </dir>
+ </contents>
+ <dependencies>
+  <required>
+   <php>
+    <min>8.0.0</min>
+   </php>
+   <pearinstaller>
+    <min>1.4.0</min>
+   </pearinstaller>
+  </required>
+ </dependencies>
+ <providesextension>libgeodesk</providesextension>
+ <extsrcrelease />
+ <changelog>
+  <release>
+   <version>
+    <release>1.0.0</release>
+    <api>1.0.0</api>
+   </version>
+   <stability>
+    <release>beta</release>
+    <api>beta</api>
+   </stability>
+   <date>2024-01-01</date>
+   <license uri="http://www.gnu.org/licenses/lgpl-3.0.html">LGPL-3.0</license>
+   <notes>
+Initial release.
+   </notes>
+  </release>
+ </changelog>
+</package>
+

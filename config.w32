@@ -1,0 +1,20 @@
+// $Id$
+// vim:ft=javascript
+
+ARG_ENABLE("libgeodesk", "enable libgeodesk support", "no");
+
+if (PHP_LIBGEODESK != "no") {
+    EXTENSION("libgeodesk", "src/geodesk_extension.cpp src/Features.cpp src/Feature.cpp src/Relation.cpp src/Query.cpp", true);
+    
+    // Добавить директории включения
+    ADD_FLAG("CFLAGS", "-I" + configure_module_dirname + "/php-cpp/include");
+    ADD_FLAG("CFLAGS", "-I" + configure_module_dirname + "/libgeodesk/include");
+    ADD_FLAG("CFLAGS", "-I" + configure_module_dirname + "/src");
+    
+    // C++20 стандарт
+    ADD_FLAG("CFLAGS", "/std:c++20");
+    
+    // Связать библиотеки
+    // ADD_LIBRARY_WITH_PATH("geodesk", configure_module_dirname + "/libgeodesk/lib", LIBGEODESK_SHARED_LIBADD);
+}
+

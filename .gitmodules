@@ -1,0 +1,10 @@
+[submodule "php-cpp"]
+	path = php-cpp
+	url = https://github.com/CopernicaMarketingSoftware/PHP-CPP.git
+	branch = master
+
+[submodule "libgeodesk"]
+	path = libgeodesk
+	url = https://github.com/clarisma/libgeodesk.git
+	branch = main
+
